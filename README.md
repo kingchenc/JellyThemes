@@ -10,7 +10,7 @@
 [![jsDelivr Hits](https://img.shields.io/jsdelivr/gh/hm/kingchenc/JellyThemes?style=for-the-badge&logo=jsdelivr&label=jsdelivr%20Hits&color=ff5627)](https://www.jsdelivr.com/package/gh/kingchenc/JellyThemes)
 [![License](https://img.shields.io/badge/License-GPL--3.0-blue?style=for-the-badge)](LICENSE)
 
-**Version 2.4** · Jellyfin 10.10, 10.11 and 12
+**Version 2.5** · Jellyfin 10.10, 10.11 and 12
 
 </div>
 
@@ -159,7 +159,7 @@ More pages, all with Solaris. Every theme has its own gallery in its own color: 
 - Item pages with a fading backdrop, a labelled Play / Resume button in your language and round photos of the cast
 - Episodes of a season as tiles
 - Your own colors, blur, speed and corners, see [Settings](#settings)
-- Small and fast: one file of about 65 KB (12 KB over the network) plus the 3 KB logo, no web fonts, no `:has()`
+- Small and fast: one file of about 90 KB (15 KB over the network) plus the 4 KB logo, no web fonts, no `:has()`
 - Works in the browser, the desktop and mobile apps, on iOS and on TVs (Samsung, LG)
 - Everything is on by default; anything can be switched off, see [Settings](#settings)
 
@@ -184,6 +184,7 @@ Add a `:root { ... }` block **under** the `@import` line in Custom CSS and set w
 | `--jt-header-width` | `95.5%` | Width of the top bar on desktop and TV, centered. `93.4%` lines it up with the page content, `100%` = full width. Phones always get the full width |
 | `--jt-glow` | accent glow | Glow around hovered cards. `none` turns it off |
 | `--jt-glow-s` | accent glow | Glow of buttons. `none` turns it off |
+| `--jt-page-bg` | accent glow | Glow at the top of every page. `none` gives a plain dark background |
 | `--jt-motion` | `0.2s` | Speed of hover animations, e.g. `0.4s` for slower. `0s` turns them off |
 | `--jt-motion-fast` | `0.15s` | Speed of small animations (letters, play button). `0s` turns them off |
 | `--jt-card-radius` | `0.6em` | Corner radius of cards |
@@ -208,8 +209,8 @@ Add a `:root { ... }` block **under** the `@import` line in Custom CSS and set w
 | `--jt-mascot-empty` | `1` | The jellyfish on empty pages ("Nothing here"). `0` hides it |
 | `--jt-mascot-menu` | `1` | The jellyfish at the end of the menu drawer. `0` hides it |
 | `--jt-mascot-bg` | `1` | A large, faint jellyfish in the background of every page. `0` hides it |
-
-While a page loads, a floating jellyfish replaces Jellyfin's spinning circle.
+| `--jt-mascot-loading` | `1` | The floating jellyfish while a page or video loads. `0` gives Jellyfin's spinning circle |
+| `--jt-mascot-covers` | `1` | The jellyfish on cards without a picture. `0` gives Jellyfin's icons |
 | `--jt-footer-fixed` | `1` | The footer as a slim bar at the bottom of the screen on every page. `0` puts it at the end of each page instead |
 | `--jt-login-text` | `""` | A heading on the login page, e.g. `"Welcome home"` |
 | `--jt-login-bg` | `none` | Background picture of the login page, e.g. `url("https://...")` |
@@ -232,6 +233,24 @@ Put your logo somewhere online (as a PNG or SVG with a transparent background) a
 Jellyfin's own logo back: `--jt-logo: normal; --jt-logo-banner: contain; --jt-server-name: 1;`
 
 Make your logo bigger or smaller with `--jt-logo-height`. With `--jt-server-name: 1` the Jellyfin 12 top bar also shows your server name next to the logo; you can change it under **Dashboard > General**.
+
+### No jellyfish
+
+To hide the jellyfish everywhere:
+
+```css
+:root {
+    --jt-mascot-login: 0;
+    --jt-mascot-footer: 0;
+    --jt-mascot-empty: 0;
+    --jt-mascot-menu: 0;
+    --jt-mascot-bg: 0;
+    --jt-mascot-loading: 0;
+    --jt-mascot-covers: 0;
+}
+```
+
+The logo has a jellyfish too. For Jellyfin's own, see [Own logo](#own-logo).
 
 ### Own colors
 
