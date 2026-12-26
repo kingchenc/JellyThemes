@@ -10,7 +10,7 @@
 [![jsDelivr Hits](https://img.shields.io/jsdelivr/gh/hm/kingchenc/JellyThemes?style=for-the-badge&logo=jsdelivr&label=jsdelivr%20Hits&color=ff5627)](https://www.jsdelivr.com/package/gh/kingchenc/JellyThemes)
 [![License](https://img.shields.io/badge/License-GPL--3.0-blue?style=for-the-badge)](LICENSE)
 
-**Version 2.5** · Jellyfin 10.10, 10.11 and 12
+**Version 2.6** · Jellyfin 10.10, 10.11 and 12
 
 </div>
 
@@ -159,7 +159,7 @@ More pages, all with Solaris. Every theme has its own gallery in its own color: 
 - Item pages with a fading backdrop, a labelled Play / Resume button in your language and round photos of the cast
 - Episodes of a season as tiles
 - Your own colors, blur, speed and corners, see [Settings](#settings)
-- Small and fast: one file of about 90 KB (15 KB over the network) plus the 4 KB logo, no web fonts, no `:has()`
+- Small and fast: one file of about 100 KB (16 KB over the network) plus the 4 KB logo, no web fonts, no `:has()`
 - Works in the browser, the desktop and mobile apps, on iOS and on TVs (Samsung, LG)
 - Everything is on by default; anything can be switched off, see [Settings](#settings)
 
@@ -198,6 +198,7 @@ Add a `:root { ... }` block **under** the `@import` line in Custom CSS and set w
 | `--jt-backdrop-height` | `58vh` | Height of the backdrop picture on item pages in wide windows. Jellyfin's own: `40vh` |
 | `--jt-card-extra-buttons` | `flex` | Watched and favourite buttons on hovered cards. `none` hides them |
 | `--jt-card-mini-buttons` | `flex` | Small play button on cards on phones. `none` hides it |
+| `--jt-player-icons` | `1` | The theme's own icons in the video player. `0` gives Jellyfin's icons |
 | `--jt-library-labels` | `block` | Names under the library cards on the home page. `none` hides them |
 | `--jt-library-style` | `0` | `1` shows the library cards on the home page as the theme's banner with the name in the middle in the theme's style, instead of Jellyfin's pictures with the name in plain white |
 | `--jt-original-title` | `block` | Original title on item pages. `none` hides it |
@@ -209,7 +210,8 @@ Add a `:root { ... }` block **under** the `@import` line in Custom CSS and set w
 | `--jt-mascot-empty` | `1` | The jellyfish on empty pages ("Nothing here"). `0` hides it |
 | `--jt-mascot-menu` | `1` | The jellyfish at the end of the menu drawer. `0` hides it |
 | `--jt-mascot-bg` | `1` | A large, faint jellyfish in the background of every page. `0` hides it |
-| `--jt-mascot-loading` | `1` | The floating jellyfish while a page or video loads. `0` gives Jellyfin's spinning circle |
+| `--jt-mascot-loading` | `1` | The floating jellyfish while a page loads. `0` gives Jellyfin's spinning circle |
+| `--jt-mascot-player` | `0` | `1` shows the floating jellyfish also while a video loads in the player, instead of Jellyfin's spinning circle |
 | `--jt-mascot-covers` | `1` | The jellyfish on cards without a picture. `0` gives Jellyfin's icons |
 | `--jt-footer-fixed` | `1` | The footer as a slim bar at the bottom of the screen on every page. `0` puts it at the end of each page instead |
 | `--jt-login-text` | `""` | A heading on the login page, e.g. `"Welcome home"` |
