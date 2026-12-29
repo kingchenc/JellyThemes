@@ -1,0 +1,39 @@
+name: Idea or wish
+description: Something the themes should do, or a new setting
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Many things can be changed already, see [Settings](https://github.com/kingchenc/JellyThemes#settings).
+
+        The themes are CSS only. They can change how Jellyfin looks, but they cannot add new functions.
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+      description: What should look different, and on which page?
+    validations:
+      required: true
+
+  - type: textarea
+    id: picture
+    attributes:
+      label: Picture or example
+      description: A screenshot, a sketch or a link to something similar, if you have one.
+
+  - type: dropdown
+    id: theme
+    attributes:
+      label: Theme
+      options:
+        - All themes
+        - Solaris
+        - Obsidian
+        - Nebula
+        - Ember
+        - Void
+        - Phantom
+    validations:
+      required: true
