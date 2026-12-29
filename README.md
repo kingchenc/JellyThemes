@@ -198,6 +198,7 @@ Add a `:root { ... }` block **under** the `@import` line in Custom CSS and set w
 | `--jt-backdrop-height` | `58vh` | Height of the backdrop picture on item pages in wide windows. Jellyfin's own: `40vh` |
 | `--jt-card-extra-buttons` | `flex` | Watched and favourite buttons on hovered cards. `none` hides them |
 | `--jt-card-mini-buttons` | `flex` | Small play button on cards on phones. `none` hides it |
+| `--jt-scroll-arrows` | `flex` | Previous/next arrows above rows that are wider than the screen, with a mouse. `none` hides them |
 | `--jt-player-icons` | `1` | The theme's own icons in the video player. `0` gives Jellyfin's icons |
 | `--jt-library-labels` | `block` | Names under the library cards on the home page. `none` hides them |
 | `--jt-library-style` | `0` | `1` shows the library cards on the home page as the theme's banner with the name in the middle in the theme's style, instead of Jellyfin's pictures with the name in plain white |
