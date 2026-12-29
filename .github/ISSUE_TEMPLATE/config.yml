@@ -1,8 +1,0 @@
-blank_issues_enabled: false
-contact_links:
-  - name: Change or turn something off
-    url: https://github.com/kingchenc/JellyThemes#settings
-    about: Every setting of the themes, with its default
-  - name: Problem with Jellyfin itself
-    url: https://github.com/jellyfin/jellyfin-web/issues
-    about: If it also happens without the theme, please report it to Jellyfin
